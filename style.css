@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: montserrat, sans-serif;
+}
+p {
+    margin: 0;
+    padding: 0;
+    display:flex;
+}
+
+.top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    display:flex;
+    justify-content: space-around;
+    align-items:flex-start;
+    padding: 20px;
+    background-color: grey; /* #f0f0f0; */
+}
+
+.fpart {
+    display: flex;
+    margin-right: auto;
+}
+
+.top1 {
+    background-color: grey;
+}
+
+.top ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+   /* padding-bottom: 10px; */
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    border-right: 3px solid #333;
+    padding: 0 10px;
+}
+
+.pdts {
+    width: 100vw;
+    margin: 0;
+    position:relative;
+    padding: 0;
+    display:flex;
+    justify-content: center;
+   gap: 20px;
+}
+
+figure {
+    /* display: flex; */
+    width: 28vw;
+    height: 30vh;
+    margin: 0;
+    padding: 0;
+}
+
+figure img {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    overflow: scroll;
+    /* flex-grow: 1; */
+    object-fit: cover;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+.intro {
+    margin-top: 90px;
+    text-align: center;
+    padding: 0;
+}
+
+.intro h1 {
+    font-size: 2rem;
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+.shop-now {
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase; 
+    position: relative;
+    /* border: 2px solid black;
+    border-radius: 5px; */
+ } 
+
+ button {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 10px 50px;
+    margin: 30px 20px;
+    background-color: #FFF;
+ }
+
+ .feat h1 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;
+    font-size: 30px;/* 1.5rem; */
+ }
+
+ .featured {
+    width: 75vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    gap: 20px;
+    margin-top: 5px;
+    /* border: 2px solid black; */
+ }
+
+ .featured img {
+    margin: 0;
+    padding: 0;
+ }
