@@ -15,7 +15,7 @@ p {
     left: 0;
     width: 100vw;
     display:flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items:flex-start;
     padding: 20px;
     background-color: grey; /* #f0f0f0; */
@@ -23,7 +23,7 @@ p {
 
 .fpart {
     display: flex;
-    margin-right: auto;
+    margin-right: 50px;
 }
 
 .top1 {
